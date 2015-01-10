@@ -2,3 +2,4 @@
 * Application Architecture
   * [[Database Schema|schema]]
   * [[Code Organization|code]]
+  * [[Page Layout|layout]]
