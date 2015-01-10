@@ -1,2 +1,2 @@
 # Page Layout
-![Mockup](https://www.dropbox.com/s/gxsw3lo3uhn860p/mockup.jpg?dl=1)
+![Mockup](https://dl.dropboxusercontent.com/content_link/gx1wV04XmHbTvbQguxyapyv4YbyfIUFoTmacVTG9OB8OSBKhpChGT5JJXDjLwMfm?dl=1)
