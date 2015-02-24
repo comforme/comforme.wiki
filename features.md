@@ -1,3 +1,5 @@
+# Current Features
+
 It is now possible for users to
    * Sign up for an account and verify their email address
    * Reset forgotten passwords
